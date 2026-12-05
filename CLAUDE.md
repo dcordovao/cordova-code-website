@@ -6,6 +6,15 @@ La fuente de verdad de negocio sigue viviendo en Google Drive ("Cordova Code Sol
 instrucciones generales que Diego mantiene fuera de este repo — este archivo es la traducción a
 reglas de código, no la fuente original.
 
+## Estructura actual (importante)
+
+`cordovacodes.com` es hoy el portfolio personal de Diego (raíz: `index.html`, `proyectos.html`).
+El sitio de Cordova Code Solutions vive en `empresa/`, oculto a propósito: no se enlaza desde el
+portfolio, lleva `noindex` y está excluido en `robots.txt`. Las reglas de "Reglas de contenido"
+siguen aplicando a `empresa/`; las de la sección "`dev/`" aplican ahora a la raíz del sitio. Las
+rutas de `assets/` desde `empresa/` son `../assets/`. `sonoria/` es un build generado desde el
+repo de Sonoria: no editarlo a mano.
+
 ## Contexto de negocio
 
 Cordova Code Solutions resuelve problemas de desarrollo de software, creación de sitios/sistemas a

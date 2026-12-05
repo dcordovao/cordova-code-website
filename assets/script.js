@@ -12,13 +12,13 @@ document.addEventListener('DOMContentLoaded', function () {
     var css = getComputedStyle(document.documentElement);
     mermaid.initialize({
       startOnLoad: true,
-      theme: 'dark',
+      theme: 'base',
       themeVariables: {
         background: css.getPropertyValue('--bg').trim(),
         primaryColor: css.getPropertyValue('--bg-alt').trim(),
         primaryTextColor: css.getPropertyValue('--text').trim(),
-        primaryBorderColor: css.getPropertyValue('--teal').trim(),
-        lineColor: css.getPropertyValue('--teal').trim(),
+        primaryBorderColor: css.getPropertyValue('--accent-text').trim(),
+        lineColor: css.getPropertyValue('--accent-text').trim(),
         secondaryColor: css.getPropertyValue('--line').trim(),
         tertiaryColor: css.getPropertyValue('--bg-alt').trim(),
         fontFamily: "'JetBrains Mono', monospace"

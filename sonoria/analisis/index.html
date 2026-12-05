@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sonoria: aprende y practica teoría musical jugando." />
+    <link rel="icon" href="/sonoria/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <title>Sonoria</title>
+    <script>
+      // Aplica la apariencia guardada antes de pintar (ver src/theme/ThemeContext.tsx).
+      (function () {
+        var a = {};
+        try { a = JSON.parse(localStorage.getItem('sonoria-apariencia') || '{}'); } catch (e) {}
+        var q = new URLSearchParams(location.search);
+        if (q.get('paleta')) a.palette = q.get('paleta');
+        if (q.get('modo')) a.mode = q.get('modo');
+        var mode = a.mode || 'light';
+        if (mode === 'system') mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.palette = a.palette || 'cobalto';
+        document.documentElement.dataset.mode = mode;
+      })();
+    </script>
+    <script type="module" crossorigin src="/sonoria/assets/index-iBcOYKXr.js"></script>
+    <link rel="stylesheet" crossorigin href="/sonoria/assets/index-g1gG9UN8.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
